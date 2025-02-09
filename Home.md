@@ -1,4 +1,7 @@
 Welcome to the lydn-ly-platform-web wiki! 
+
+***
+
 Read me.
 If you are interested in the project, or you are already working in it (with it), you need to contact the creator to get access to work with the project. If you are a representative of a partner, an agent or another person, you need to contact your manager
 
